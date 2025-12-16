@@ -40,11 +40,11 @@ This page explains how to set up a local development environment for **CCOF**.
 
 This section will provide you with a quick guide about how to setup VS Code for this project. It will give you an overview of the required (and optional) extensions, VS Code settings, and repository setup.
 
-#### 1. Install Visual Studio Code 
+### 1. Install Visual Studio Code 
 
 Install Visual Studio Code from [here](https://code.visualstudio.com/).
 
-#### 2. Required Extensions
+### 2. Required Extensions
 
 Install the following VS Code extensions: 
 
